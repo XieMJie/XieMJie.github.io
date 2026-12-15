@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoGA · Observation-Conditioned Refinement of Monocular Human Motion</title>
+<meta name="description" content="Explore human meshes recovered from nine-frame video windows. Rotate selected MoGA predictions and compare matched 3DPW validation results.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="MoGA · Monocular human motion reconstruction">
+<meta property="og:description" content="Rotate reconstructed human poses and inspect joint and surface errors across 12 videos.">
+<meta property="og:image" content="https://xiemjie.github.io/moga/preview.png">
+<meta property="og:url" content="https://xiemjie.github.io/moga/">
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="image" href="assets/0-0.webp">
+<link rel="stylesheet" href="style.css">
+<script>window.SETS=[]</script>
+<script defer src="assets/set0.js"></script><script defer src="assets/set1.js"></script>
+<script defer src="assets/set2.js"></script><script defer src="assets/set3.js"></script>
+<script defer src="data.js"></script><script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="spin" viewBox="0 0 24 24"><path d="M8 6c-4 1-6 3-6 6 0 4 4 6 10 6s10-2 10-6-4-6-10-6m3-3-3 3 3 3"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 3v17h17M9 15v-5m5 5V4m5 11V8"/></symbol>
+<symbol id="lang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="restore" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8m-2-8V4m0 6h6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</defs></svg>
+<header><nav><a class="logo" href="#top"><img src="mark.svg" width="30" height="30" alt="">MoGA</a>
+<div class="links"><a href="#demo" data-zh="演示">Demo</a><a href="#method" data-zh="方法">Method</a><a href="#results" data-zh="结果">Results</a></div>
+<button id="language"><svg><use href="#lang"/></svg><span>中文</span></button></nav></header>
+<main>
+<section class="intro">
+<h1><span class="word">MoGA</span><span data-zh="基于观测信息的单目人体运动优化">Observation-Conditioned Refinement<br> of Monocular Human Motion</span></h1>
+<div class="actions"><a href="#demo" class="primary"><svg><use href="#spin"/></svg><span data-zh="交互演示">Interactive demo</span></a><a href="#results"><svg><use href="#bars"/></svg><span data-zh="实验结果">Results</span></a><a href="moga-validation.csv" download><svg><use href="#down"/></svg><span data-zh="逐视频数据">Data CSV</span></a></div>
+</section>
+<section class="viewer" id="demo" aria-label="Interactive reconstruction viewer">
+<div class="bar">
+<div class="switch" id="actions"><button data-zh="跑酷" aria-pressed="true">Parkour</button><button data-zh="自由动作">Freestyle</button><button data-zh="篮球">Basketball</button><button data-zh="关节活动">Mobility</button></div>
+<div class="switch modes" id="modes"><button aria-pressed="true" data-zh="网格">Mesh</button><button data-zh="叠加">Overlay</button><button data-zh="骨架">Joints</button></div>
+</div>
+<div id="stage" tabindex="0" role="group" aria-label="Rotate views by dragging horizontally, or use the arrow keys">
+<div class="floor"></div>
+<div id="figures">
+<img id="poses" src="assets/0-0.webp" width="2400" height="480" draggable="false" alt="Six pre-rendered MoGA reconstructions">
+<svg id="skeletons" viewBox="0 0 600 120" preserveAspectRatio="none"></svg><div id="ground"></div></div>
+<div id="pick"></div><div id="frames"></div><div id="solo" hidden><div id="closeup"></div><div class="step"><button id="prev" aria-label="Previous pose">←</button><span id="soloLabel"></span><button id="next" aria-label="Next pose">→</button><button id="exit" data-zh="全部姿态">All poses</button></div></div>
+</div>
+<div class="controls">
+<button id="auto" aria-pressed="false"><svg><use href="#spin"/></svg><span data-zh="自动旋转">Auto-rotate</span></button>
+<span class="angle">0°</span><input type="range" id="yaw" min="0" max="47" value="0" aria-label="Viewing angle"><output id="angle">0°</output>
+<button id="reset" aria-label="Reset view"><svg><use href="#restore"/></svg></button>
+</div>
+</section>
+<div class="caption"><span data-zh="拖动可旋转，点击人体可放大。每个姿态取自九帧窗口的中心帧。">Drag to rotate. Select a body to enlarge it. Each pose comes from a nine-frame window.</span><span id="sample"></span></div>
+<section id="method" class="block">
+<div class="eyebrow" data-zh="01　研究方法">01　METHOD</div>
+<h2 data-zh="每个关节应该修正多少？">How much should each joint move?</h2>
+<p class="lead" data-zh="同一帧里，手腕可能被遮挡，而肩膀清晰可见。MoGA 使用目标帧前后各四帧的观测，为每个关节单独估计修正幅度，再把修正后的关节拟合到一个完整的 SMPL 人体上。">A wrist can disappear behind the torso while the shoulder stays in clear view. MoGA uses four frames on either side of the target to decide how much to adjust each joint, then fits a single SMPL body to those positions.</p>
+<div class="method">
+<article><div class="diagram" id="window"></div><h3 data-zh="追踪九帧内的同一人">Track one person</h3><p data-zh="从中心帧向前后关联检测框。HMR2a 提供三维轨迹，ViTPose 提供二维关节位置和置信度。">Link detections across nine frames. HMR2a supplies 3D tracks and ViTPose estimates 2D joints and confidence.</p></article>
+<article><div class="diagram" id="cal"></div><h3 data-zh="按关节分配修正幅度">Calibrate each joint</h3><p data-zh="从 CameraHMR 单帧姿态出发。根据关节类型、运动速度、观测支持和模型分歧，为三种修正方向分配有限的权重。图中条形为示意。">Start from CameraHMR. Joint type, motion, track support and model disagreement set bounded weights for three possible corrections. The bars illustrate the weighting rule.</p></article>
+<article><div class="diagram" id="fit"></div><h3 data-zh="拟合完整人体网格">Fit the body surface</h3><p data-zh="固定体型，以修正后的关节为目标更新旋转。根关节增量最多为 4°，其余参与拟合的关节最多为 8°。">Keep body shape fixed. Fit pose to the corrected joints with rotation updates capped at 4° for the root and 8° for other active joints.</p></article>
+</div>
+<details><summary data-zh="本次演示采用了哪个 MoGA 版本？">Which version of MoGA is shown?</summary>
+<p data-zh="这里展示的是轻量时序与关节校准版本。早期实验也研究了视频扩散特征，当前页面的结果没有使用 VACE。演示通过 48 个预渲染角度展示真实预测，浏览器不会对上传视频运行模型。网格按骨盆居中，各个预览分别调整显示比例。">This demo shows the lightweight temporal model with joint calibration. Earlier experiments also studied video diffusion features. The results here use no VACE features. The viewer rotates through 48 pre-rendered views of saved predictions. It runs no inference in the browser. Each body is pelvis-centered and scaled for display.</p></details>
+</section>
+<section class="block" id="results">
+<div class="eyebrow" data-zh="02　定量结果">02　EVALUATION</div>
+<h2 data-zh="3DPW 验证集表现">Results on 3DPW validation</h2>
+<div class="tabs"><div class="switch" id="sets"><button aria-pressed="true" data-zh="冻结复验">Locked sample</button><button data-zh="首轮探索">Exploratory sample</button></div><span id="coverage"></span></div>
+<div class="tablebox"><table><thead><tr><th data-zh="方法">Method</th><th>MPJPE ↓</th><th>PA-MPJPE ↓</th><th>PVE ↓</th></tr></thead><tbody id="table"></tbody></table></div>
+<p id="stats"></p>
+<div class="charthead"><h3 data-zh="逐视频误差变化">Change by video</h3><select id="metric" aria-label="Metric"><option>MPJPE</option><option>PA-MPJPE</option><option>PVE</option></select></div>
+<div class="legend"><span data-zh="MoGA 减去时序基线，单位 mm">MoGA minus temporal baseline, mm</span><b data-zh="误差下降">Lower error</b><b data-zh="误差上升">Higher error</b></div>
+<div id="chart"></div>
+<p id="note"></p>
+<details><summary data-zh="评测协议与局限">Evaluation protocol and limitations</summary>
+<p data-zh="两批取自相同的 12 段视频，所有窗口的原始画面哈希均跨批去重。首轮之后增加的校准器仅用 192 个训练窗口的折外预测学习，复验前冻结参数。复验检验相同视频中的新画面。数据为验证集抽样，未评测官方测试集。">Both samples cover the same 12 videos with no overlapping source images. After the exploratory pass, we learned calibration from out-of-fold predictions on 192 training windows. We froze it for the second pass on new frames from those videos. These are sampled validation results. We have not evaluated the official test split here.</p>
+<p data-zh="先冻结预测，再通过二维标注关联人物。只对匹配到的有效人帧计算均值，所有模型使用同一批人帧。MPJPE 和 PVE 分别衡量骨盆对齐的关节和顶点误差，PA-MPJPE 额外允许旋转、平移和统一缩放。区间按视频配对重采样 10,000 次。">We match frozen predictions to people using 2D annotations for scoring. All methods use the same matched person-frames. MPJPE and PVE measure pelvis-aligned joint and vertex errors. PA-MPJPE also allows a similarity transform. We resample whole videos in pairs 10,000 times for descriptive intervals.</p>
+</details>
+</section>
+</main>
+<footer><div><strong data-zh="数据与模型出处">Data and body model</strong><p><a href="https://virtualhumans.mpi-inf.mpg.de/3DPW/">3DPW ↗</a>　von Marcard et al. · Recovering Accurate 3D Human Pose in the Wild Using IMUs and a Moving Camera · ECCV 2018</p><p><a href="https://smpl.is.tue.mpg.de/">SMPL ↗</a>　Loper et al. · SMPL: A Skinned Multi-Person Linear Model · ACM TOG 2015</p></div><a href="#top" data-zh="返回顶部 ↑">Back to top ↑</a></footer>
+</body></html>
+

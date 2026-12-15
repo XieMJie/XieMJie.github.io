@@ -1,0 +1,121 @@
+sample,video,matched,model,MPJPE_mm,PA_MPJPE_mm,PVE_mm
+locked,courtyard_basketball_01,11,CameraHMR,46.36749,31.83088,58.67859
+locked,courtyard_basketball_01,11,Temporal baseline,43.19806,28.76471,56.50884
+locked,courtyard_basketball_01,11,Light fusion,45.54088,30.08282,59.65104
+locked,courtyard_basketball_01,11,Motion guard,45.0763,29.64145,58.95771
+locked,courtyard_basketball_01,11,MoGA joint calibration,43.69744,28.99856,57.42078
+locked,courtyard_dancing_00,15,CameraHMR,60.40663,35.73997,76.03284
+locked,courtyard_dancing_00,15,Temporal baseline,56.00889,34.84692,70.06526
+locked,courtyard_dancing_00,15,Light fusion,56.85277,33.39972,70.93286
+locked,courtyard_dancing_00,15,Motion guard,56.10286,33.1427,70.19241
+locked,courtyard_dancing_00,15,MoGA joint calibration,55.33166,32.71611,69.6246
+locked,courtyard_drinking_00,22,CameraHMR,58.63637,32.06095,68.95063
+locked,courtyard_drinking_00,22,Temporal baseline,57.11959,32.52725,67.76041
+locked,courtyard_drinking_00,22,Light fusion,48.85872,28.69677,58.17258
+locked,courtyard_drinking_00,22,Motion guard,50.37652,29.32672,59.85751
+locked,courtyard_drinking_00,22,MoGA joint calibration,49.8003,28.71663,59.04124
+locked,courtyard_hug_00,19,CameraHMR,86.13697,56.59092,106.42221
+locked,courtyard_hug_00,19,Temporal baseline,80.23094,51.52817,100.5625
+locked,courtyard_hug_00,19,Light fusion,83.43914,53.13096,103.83987
+locked,courtyard_hug_00,19,Motion guard,83.44955,53.01817,103.83519
+locked,courtyard_hug_00,19,MoGA joint calibration,82.27286,52.04223,102.45957
+locked,courtyard_jumpBench_01,11,CameraHMR,61.58952,28.25615,69.12476
+locked,courtyard_jumpBench_01,11,Temporal baseline,52.64068,26.28541,58.75399
+locked,courtyard_jumpBench_01,11,Light fusion,48.72566,27.26916,56.81612
+locked,courtyard_jumpBench_01,11,Motion guard,49.05407,27.0013,57.05503
+locked,courtyard_jumpBench_01,11,MoGA joint calibration,50.05862,26.51224,57.40283
+locked,courtyard_rangeOfMotions_01,20,CameraHMR,70.12838,37.9344,84.16737
+locked,courtyard_rangeOfMotions_01,20,Temporal baseline,65.60141,37.79106,78.79985
+locked,courtyard_rangeOfMotions_01,20,Light fusion,67.68368,37.8978,83.92836
+locked,courtyard_rangeOfMotions_01,20,Motion guard,66.92388,37.33852,82.51538
+locked,courtyard_rangeOfMotions_01,20,MoGA joint calibration,66.95918,37.11595,82.54906
+locked,downtown_walkDownhill_00,11,CameraHMR,42.28725,27.94153,50.02939
+locked,downtown_walkDownhill_00,11,Temporal baseline,47.86018,29.68098,56.20085
+locked,downtown_walkDownhill_00,11,Light fusion,47.41764,30.10873,54.80444
+locked,downtown_walkDownhill_00,11,Motion guard,47.39558,29.91891,54.658
+locked,downtown_walkDownhill_00,11,MoGA joint calibration,46.17637,29.18588,53.66654
+locked,outdoors_crosscountry_00,11,CameraHMR,115.28112,56.92691,127.51281
+locked,outdoors_crosscountry_00,11,Temporal baseline,114.74193,58.38918,126.99439
+locked,outdoors_crosscountry_00,11,Light fusion,117.95558,55.55667,131.97064
+locked,outdoors_crosscountry_00,11,Motion guard,116.88297,54.94074,129.64586
+locked,outdoors_crosscountry_00,11,MoGA joint calibration,116.03507,55.11799,128.90953
+locked,outdoors_freestyle_01,11,CameraHMR,48.19323,28.97225,53.93915
+locked,outdoors_freestyle_01,11,Temporal baseline,46.73353,32.76607,53.3663
+locked,outdoors_freestyle_01,11,Light fusion,41.87429,26.86007,46.39592
+locked,outdoors_freestyle_01,11,Motion guard,43.53863,28.44814,48.99741
+locked,outdoors_freestyle_01,11,MoGA joint calibration,43.48919,28.10481,48.22776
+locked,outdoors_golf_00,11,CameraHMR,35.19426,19.3161,40.77511
+locked,outdoors_golf_00,11,Temporal baseline,36.84726,21.55439,43.0457
+locked,outdoors_golf_00,11,Light fusion,47.38326,23.60486,53.94825
+locked,outdoors_golf_00,11,Motion guard,46.0073,23.01607,52.53853
+locked,outdoors_golf_00,11,MoGA joint calibration,43.89132,22.93493,49.95139
+locked,outdoors_parcours_00,10,CameraHMR,66.49337,48.35114,88.99306
+locked,outdoors_parcours_00,10,Temporal baseline,63.47208,46.47017,87.52373
+locked,outdoors_parcours_00,10,Light fusion,58.55569,44.07978,78.73497
+locked,outdoors_parcours_00,10,Motion guard,59.83421,44.77805,80.59187
+locked,outdoors_parcours_00,10,MoGA joint calibration,59.92616,44.62769,81.2267
+locked,outdoors_parcours_01,11,CameraHMR,82.82316,42.67171,91.54058
+locked,outdoors_parcours_01,11,Temporal baseline,77.58781,43.70048,87.27628
+locked,outdoors_parcours_01,11,Light fusion,78.54324,43.29996,89.51381
+locked,outdoors_parcours_01,11,Motion guard,78.45218,43.29363,89.23659
+locked,outdoors_parcours_01,11,MoGA joint calibration,77.21985,42.93559,87.81457
+exploratory,courtyard_basketball_01,12,CameraHMR,48.41614,30.85907,62.91438
+exploratory,courtyard_basketball_01,12,Temporal baseline,46.71253,30.77745,60.8115
+exploratory,courtyard_basketball_01,12,Light fusion,45.09589,27.4717,58.29572
+exploratory,courtyard_basketball_01,12,Motion guard,44.91279,27.57879,58.01827
+exploratory,courtyard_basketball_01,12,MoGA joint calibration,43.71,27.17774,56.69827
+exploratory,courtyard_dancing_00,20,CameraHMR,81.32539,46.92496,101.75043
+exploratory,courtyard_dancing_00,20,Temporal baseline,78.35581,46.81313,97.94081
+exploratory,courtyard_dancing_00,20,Light fusion,78.8398,45.26937,99.49919
+exploratory,courtyard_dancing_00,20,Motion guard,75.99464,44.15242,95.87859
+exploratory,courtyard_dancing_00,20,MoGA joint calibration,77.02041,44.24356,97.59388
+exploratory,courtyard_drinking_00,24,CameraHMR,60.89373,30.90423,70.20939
+exploratory,courtyard_drinking_00,24,Temporal baseline,57.12065,30.76327,66.16523
+exploratory,courtyard_drinking_00,24,Light fusion,51.79157,28.16934,60.4644
+exploratory,courtyard_drinking_00,24,Motion guard,51.8131,28.05449,60.44375
+exploratory,courtyard_drinking_00,24,MoGA joint calibration,52.31546,28.21524,60.91769
+exploratory,courtyard_hug_00,20,CameraHMR,79.70982,52.63829,101.29672
+exploratory,courtyard_hug_00,20,Temporal baseline,74.08781,48.88102,94.9399
+exploratory,courtyard_hug_00,20,Light fusion,76.74791,49.85969,97.25101
+exploratory,courtyard_hug_00,20,Motion guard,76.73441,49.81314,97.3138
+exploratory,courtyard_hug_00,20,MoGA joint calibration,75.72665,48.89167,95.97778
+exploratory,courtyard_jumpBench_01,12,CameraHMR,57.81718,30.74185,69.25842
+exploratory,courtyard_jumpBench_01,12,Temporal baseline,50.6327,31.79478,61.15869
+exploratory,courtyard_jumpBench_01,12,Light fusion,47.78606,31.85075,58.62417
+exploratory,courtyard_jumpBench_01,12,Motion guard,47.69176,31.43189,58.52783
+exploratory,courtyard_jumpBench_01,12,MoGA joint calibration,48.07358,30.80011,58.80301
+exploratory,courtyard_rangeOfMotions_01,22,CameraHMR,63.7474,36.20295,78.71951
+exploratory,courtyard_rangeOfMotions_01,22,Temporal baseline,58.34825,35.93434,72.35145
+exploratory,courtyard_rangeOfMotions_01,22,Light fusion,60.71244,35.19578,76.44205
+exploratory,courtyard_rangeOfMotions_01,22,Motion guard,59.77123,34.97172,74.95701
+exploratory,courtyard_rangeOfMotions_01,22,MoGA joint calibration,59.0848,34.74925,74.44948
+exploratory,downtown_walkDownhill_00,12,CameraHMR,45.63289,30.20292,56.23841
+exploratory,downtown_walkDownhill_00,12,Temporal baseline,49.20202,31.42065,59.37263
+exploratory,downtown_walkDownhill_00,12,Light fusion,47.76038,29.518,57.29501
+exploratory,downtown_walkDownhill_00,12,Motion guard,47.40353,29.41065,56.90487
+exploratory,downtown_walkDownhill_00,12,MoGA joint calibration,46.83245,29.36076,56.59307
+exploratory,outdoors_crosscountry_00,12,CameraHMR,109.06471,50.00566,117.39481
+exploratory,outdoors_crosscountry_00,12,Temporal baseline,106.24033,49.0993,115.44
+exploratory,outdoors_crosscountry_00,12,Light fusion,104.82282,47.55643,115.45486
+exploratory,outdoors_crosscountry_00,12,Motion guard,107.59017,48.2083,117.82539
+exploratory,outdoors_crosscountry_00,12,MoGA joint calibration,105.49991,47.94486,115.00431
+exploratory,outdoors_freestyle_01,12,CameraHMR,49.9578,28.65784,54.80247
+exploratory,outdoors_freestyle_01,12,Temporal baseline,48.80995,32.2142,53.73113
+exploratory,outdoors_freestyle_01,12,Light fusion,50.04672,30.43279,54.38971
+exploratory,outdoors_freestyle_01,12,Motion guard,48.42851,30.26581,52.61358
+exploratory,outdoors_freestyle_01,12,MoGA joint calibration,48.10536,30.27912,52.39255
+exploratory,outdoors_golf_00,12,CameraHMR,34.33185,18.87762,41.72504
+exploratory,outdoors_golf_00,12,Temporal baseline,34.71821,20.69273,41.97598
+exploratory,outdoors_golf_00,12,Light fusion,46.75092,22.33192,53.72995
+exploratory,outdoors_golf_00,12,Motion guard,44.75183,21.90308,51.74536
+exploratory,outdoors_golf_00,12,MoGA joint calibration,42.30301,21.66553,48.78586
+exploratory,outdoors_parcours_00,12,CameraHMR,58.04354,36.41073,72.31113
+exploratory,outdoors_parcours_00,12,Temporal baseline,55.40485,34.28404,68.95058
+exploratory,outdoors_parcours_00,12,Light fusion,53.55055,33.38291,67.04462
+exploratory,outdoors_parcours_00,12,Motion guard,53.51247,34.03059,66.84275
+exploratory,outdoors_parcours_00,12,MoGA joint calibration,53.1562,33.39484,66.03964
+exploratory,outdoors_parcours_01,12,CameraHMR,76.34219,41.12601,83.6437
+exploratory,outdoors_parcours_01,12,Temporal baseline,69.88104,40.83963,77.10242
+exploratory,outdoors_parcours_01,12,Light fusion,70.05088,43.07056,78.80545
+exploratory,outdoors_parcours_01,12,Motion guard,69.84091,42.39861,78.12853
+exploratory,outdoors_parcours_01,12,MoGA joint calibration,70.51451,42.14103,78.94851
