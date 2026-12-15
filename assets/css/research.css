@@ -1,0 +1,50 @@
+/* Research articles use the Academic Pages theme and its light/dark switch. */
+:root { --ink: #154c55; --accent: #00665e; --muted: #51616c; --rule: #d4dfe0; --shade: #f2f7f6; }
+html[data-theme="dark"] { --ink: #c2e6e6; --accent: #88dfcd; --muted: #becacc; --rule: #43585e; --shade: #26363b; }
+html {scroll-padding-top: 5.2rem;}
+#main .page__inner-wrap {max-width: 49rem;}
+#main .page__content {line-height: 1.6;}
+#main .page__content p {margin: 0 0 .85em;}
+#main .page__content a, #main .author__urls a:hover {color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px;}
+#main .page__content a:hover {text-decoration-thickness: 2px;}
+#main .page__content h1, #main .page__title, #main .page__content h2 {color: var(--ink); letter-spacing: -.02em; line-height: 1.24;}
+#main .profile-intro h1 {font-size: 1.6em; margin: 0 0 .55em;}
+#main .page__content h2 {border-bottom: 1px solid var(--rule); padding-bottom: .35em; margin: 1.55em 0 .75em; font-size: 1.38em;}
+#main .work-list h3 {margin: 0 0 .4em; font-size: 1.12em; line-height: 1.38; letter-spacing: -.012em; text-wrap: pretty;}
+#main .work-list section + section {border-top: 1px solid var(--rule); margin-top: 1.45em; padding-top: 1.4em;}
+#main .education, #main .authors, #main .collab, #main .byline, #main .read, #main .extras {font-size: .93em;}
+#main .education {border-left: 3px solid var(--accent); padding-left: .9em; margin-top: 1.2em;}
+#main .authors, #main .collab, #main .byline {color: var(--muted);}
+#main .byline strong, #main .honors time {color: var(--accent);}
+#main .byline span {float: right; font-variant-numeric: tabular-nums;}
+#main .byline::after {content: ""; display: table; clear: both;}
+#main .read a {font-weight: 600;}
+#main .read {margin-bottom: 0;}
+#main .honors {padding: 0; list-style: none;}
+#main .honors li, #main .skills {display: grid; grid-template-columns: 6.3em 1fr; gap: .45em 1em;}
+#main .honors li {margin-bottom: .7em;}
+#main .skills {grid-template-columns: 10em 1fr;}
+#main .skills dt, #main .skills dd {margin: 0; padding: 0;}
+#main .note table {width: 100%; display: table; font-size: .94em; font-variant-numeric: tabular-nums; margin: 1.4em 0; table-layout: auto;}
+#main .note caption {color: var(--muted); text-align: left; font-size: .94em; padding-bottom: .45em;}
+#main .note th, #main .note td {background: transparent; color: inherit; border: 0; border-bottom: 1px solid var(--rule); padding: .58em .7em; text-align: left;}
+#main .note thead, #main .note thead tr {background: var(--shade); color: var(--ink);}
+#main .note tbody th {font-weight: 500;}
+#main .note tr > :last-child {text-align: right;}
+#main .note .read {margin-top: 1.4em;}
+@media (max-width: 680px) {
+  #main .byline span {display: block; float: none;}
+  #main .skills {display: block;}
+  #main .skills dd {margin-bottom: .6em;}
+  #main .honors li {gap: .5em; grid-template-columns: 5.7em 1fr;}
+  #main .note table {font-size: .82em;}
+  #main .note th, #main .note td {padding: .55em .3em;}
+  #main .page__content {overflow-wrap: anywhere;}
+  #main .profile-intro h1 {font-size: 1.4em;}
+}
+
+/* Avoid hiding the article during the theme's initial fade-in. */
+.masthead, #main {animation: none;}
+#main .author__avatar img {aspect-ratio: 1; object-fit: cover; object-position: 50% 21%;}
+#main .sidebar {opacity: 1;}
+#main .note table th {text-transform: none;}
